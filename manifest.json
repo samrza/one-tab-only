@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "One Tab Only",
+  "version": "1.0",
+  "description": "Stay focused by allowing only one tab at a time.",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "One Tab Only"
+  }
+}
